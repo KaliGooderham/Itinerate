@@ -1,0 +1,94 @@
+{
+    "itinerary": [
+        {
+            "type": "flight",
+            "title": "Flight from Chicago to Rome",
+            "date": "2025-04-11",
+            "time": "20:30",
+            "airline": "TK",
+            "route": [
+                "ORD",
+                "IST",
+                "FCO"
+            ],
+            "description": "Depart from ORD (Chicago O'Hare) to Rome with a layover in Istanbul. Duration: 15h 10m"
+        },
+        {
+            "type": "flight",
+            "title": "Flight Arrival in Rome",
+            "date": "2025-04-12",
+            "time": "18:40",
+            "airline": "TK",
+            "route": [
+                "ORD",
+                "IST",
+                "FCO"
+            ],
+            "description": "Arrive at FCO (Roma Fiumicino Airport) from Chicago via Istanbul"
+        },
+        {
+            "type": "stay",
+            "title": "Check-in at Hilton Rome Airport",
+            "date": "2025-04-12",
+            "time": "2:00 PM",
+            "name": "Hilton Rome Airport",
+            "address": "Via Arturo Ferrarin, 2, Rome, Italy",
+            "description": "Luxury hotel offering a convenient stay near FCO airport.",
+            "link": "https://www.hilton.com/en/hotels/fcoapgi-hilton-rome-airport/"
+        },
+        {
+            "type": "experience",
+            "title": "Bike Tour of the Appian Way",
+            "date": "To Be Determined",
+            "time": "To Be Determined",
+            "location": "Rome, Italy",
+            "address": "Via Appia Antica, Rome",
+            "description": "Cycle along the ancient Appian Way and explore the countryside surrounding Rome.",
+            "cost_per_person": 50.0
+        },
+        {
+            "type": "experience",
+            "title": "Pizza Making Class",
+            "date": "To Be Determined",
+            "time": "To Be Determined",
+            "location": "Rome, Italy",
+            "address": "Trastevere, Rome",
+            "description": "Learn how to make authentic Italian pizza with a professional chef.",
+            "cost_per_person": 60.0
+        },
+        {
+            "type": "stay",
+            "title": "Check-out from Hilton Rome Airport",
+            "date": "2025-05-28",
+            "time": "12:00 PM",
+            "name": "Hilton Rome Airport",
+            "address": "Via Arturo Ferrarin, 2, Rome, Italy"
+        },
+        {
+            "type": "flight",
+            "title": "Departure from Rome to Chicago",
+            "date": "2025-05-28",
+            "time": "15:30",
+            "airline": "TK",
+            "route": [
+                "FCO",
+                "IST",
+                "ORD"
+            ],
+            "description": "Depart from FCO (Roma Fiumicino Airport) to Chicago with a layover in Istanbul. Duration: 25h 10m"
+        },
+        {
+            "type": "flight",
+            "title": "Arrival in Chicago from Rome",
+            "date": "2025-05-29",
+            "time": "09:40",
+            "airline": "TK",
+            "route": [
+                "FCO",
+                "IST",
+                "ORD"
+            ],
+            "description": "Arrive at ORD (Chicago O'Hare) from Rome via Istanbul"
+        }
+    ]
+}

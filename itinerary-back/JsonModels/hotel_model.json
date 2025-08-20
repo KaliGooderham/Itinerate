@@ -1,0 +1,43 @@
+{
+    "hotels": [
+        {
+            "name": "Hilton Rome Airport",
+            "hotel_id": "1",
+            "rating": 4.3,
+            "review_count": 1500,
+            "price_per_night": 180,
+            "description": "Luxurious airport hotel with stunning views and convenient location.",
+            "link_to_site": "https://www.hilton.com/en/hotels/fcohp-hilton-rome-airport/",
+            "address": "Via Arturo Ferrarin, 2, 00054 Fiumicino RM, Italy",
+            "dist_from_fco": 1.5,
+            "amenities": [
+                "Pool",
+                "Spa",
+                "Fitness Center",
+                "Restaurants",
+                "Bar"
+            ],
+            "checkout_time": "12:00 PM",
+            "checkin_time": "3:00 PM"
+        },
+        {
+            "name": "Hotel Tiber Fiumicino",
+            "hotel_id": "2",
+            "rating": 4.0,
+            "review_count": 900,
+            "price_per_night": 120,
+            "description": "Charming hotel near Fiumicino town center with a warm ambiance.",
+            "link_to_site": "https://www.hoteltiberfiumicino.com/",
+            "address": "Via Della Torre Clementina, 276, 00054 Fiumicino RM, Italy",
+            "dist_from_fco": 3.2,
+            "amenities": [
+                "Restaurant",
+                "Bar",
+                "Garden",
+                "Terrace"
+            ],
+            "checkout_time": "11:00 AM",
+            "checkin_time": "2:00 PM"
+        }
+    ]
+}

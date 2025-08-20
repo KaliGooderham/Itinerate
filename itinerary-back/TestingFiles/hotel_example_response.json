@@ -1,0 +1,40 @@
+{
+    "hotels": [
+        {
+            "name": "Hilton Rome Airport",
+            "rating": 4.3,
+            "review_count": 1500,
+            "price_per_night": 200,
+            "description": "Luxury hotel offering a convenient stay near FCO airport.",
+            "link": "https://www.hilton.com/en/hotels/fcoapgi-hilton-rome-airport/",
+            "address": "Via Arturo Ferrarin, 2, Rome, Italy",
+            "dist_from_airport": 1.5,
+            "amenities": [
+                "Free WiFi",
+                "Spa",
+                "Gym",
+                "Restaurant"
+            ],
+            "checkout_time": "12:00 PM",
+            "checkin_time": "2:00 PM"
+        },
+        {
+            "name": "Hotel Tiber Fiumicino",
+            "rating": 4.0,
+            "review_count": 900,
+            "price_per_night": 120,
+            "description": "Charming hotel located near Fiumicino beach with easy access to FCO airport.",
+            "link": "https://www.hoteltiberfiumicino.com/",
+            "address": "Via Della Torre Clementina, 276, Rome, Italy",
+            "dist_from_airport": 3.7,
+            "amenities": [
+                "Free Breakfast",
+                "Airport Shuttle",
+                "Bar",
+                "Garden"
+            ],
+            "checkout_time": "11:00 AM",
+            "checkin_time": "1:00 PM"
+        }
+    ]
+}

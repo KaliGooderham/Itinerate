@@ -1,0 +1,109 @@
+{
+    "trip": {
+        "title": "Chicago To Rome",
+        "user_id": 1,
+        "to_location": "Rome, Italy",
+        "from_location": "Chicago, IL",
+        "one_way": false,
+        "departure_date": "2025-04-11",
+        "return_date": "2025-05-11",
+        "trip_type": "solo",
+        "adults_coming": 1,
+        "children_coming": 0,
+        "activities": [
+            "food_exploration",
+            "outdoor_activities"
+        ],
+        "budget_min": 0,
+        "budget_max": 8000
+    },
+    "flights": [
+        {
+            "id": 37,
+            "user_id": 1,
+            "trip_id": 84,
+            "flight_order_id": 0,
+            "departure_date": "2025-04-11",
+            "departure_time": "20:30:00",
+            "arrival_date": "2025-04-12",
+            "arrival_time": "18:40:00",
+            "airline": "TK",
+            "cities": [
+                "ORD",
+                "IST",
+                "FCO"
+            ],
+            "one_way": false,
+            "total_duration": "PT15H10M",
+            "total_price": 1304.0,
+            "cabin": "ECONOMY"
+        },
+        {
+            "id": 38,
+            "user_id": 1,
+            "trip_id": 84,
+            "flight_order_id": 1,
+            "departure_date": "2025-05-28",
+            "departure_time": "15:30:00",
+            "arrival_date": "2025-05-29",
+            "arrival_time": "09:40:00",
+            "airline": "TK",
+            "cities": [
+                "FCO",
+                "IST",
+                "ORD"
+            ],
+            "one_way": false,
+            "total_duration": "PT25H10M",
+            "total_price": 1304.0,
+            "cabin": "ECONOMY"
+        }
+    ],
+    "stays": [
+        {
+            "id": 17,
+            "user_id": 1,
+            "trip_id": 84,
+            "name": "Hilton Rome Airport",
+            "rating": 4.0,
+            "review_count": 1500,
+            "price_per_night": 200.0,
+            "description": "Luxury hotel offering a convenient stay near FCO airport.",
+            "link": "https://www.hilton.com/en/hotels/fcoapgi-hilton-rome-airport/",
+            "address": "Via Arturo Ferrarin, 2, Rome, Italy",
+            "dist_from_airport": 2.0,
+            "amenities": [
+                "Free WiFi",
+                "Spa",
+                "Gym",
+                "Restaurant"
+            ],
+            "checkin_date": "2025-04-12",
+            "checkin_time": "2:00 PM",
+            "checkout_date": "2025-05-28",
+            "checkout_time": "12:00 PM",
+            "total_cost": 1200.0,
+            "room_count": 3
+        }
+    ],
+    "experiences": [
+        {
+            "user_id": 1,
+            "trip_id": 84,
+            "experience": "Bike Tour of the Appian Way",
+            "description": "Cycle along the ancient Appian Way and explore the countryside surrounding Rome.",
+            "location": "Rome, Italy",
+            "address": "Via Appia Antica, Rome",
+            "cost_per_person": 50.0
+        },
+        {
+            "user_id": 1,
+            "trip_id": 84,
+            "experience": "Pizza Making Class",
+            "description": "Learn how to make authentic Italian pizza with a professional chef.",
+            "location": "Rome, Italy",
+            "address": "Trastevere, Rome",
+            "cost_per_person": 60.0
+        }
+    ]
+}

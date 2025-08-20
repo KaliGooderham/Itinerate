@@ -1,0 +1,74 @@
+{
+    "experiences": [
+        {
+            "experience": "Food and Wine Tasting Tour in Rome",
+            "description": "Explore local markets and taste traditional Italian foods and wines in Rome.",
+            "cost_per_person": 80.0,
+            "location": "Rome, Italy",
+            "address": "Via del Corso, Rome"
+        },
+        {
+            "experience": "Bike Tour of the Appian Way",
+            "description": "Cycle along the ancient Appian Way and explore the countryside surrounding Rome.",
+            "cost_per_person": 50.0,
+            "location": "Rome, Italy",
+            "address": "Via Appia Antica, Rome"
+        },
+        {
+            "experience": "Pizza Making Class",
+            "description": "Learn how to make authentic Italian pizza with a professional chef.",
+            "cost_per_person": 60.0,
+            "location": "Rome, Italy",
+            "address": "Trastevere, Rome"
+        },
+        {
+            "experience": "Hiking in the Alban Hills",
+            "description": "Take a guided hike through the picturesque Alban Hills near Rome.",
+            "cost_per_person": 40.0,
+            "location": "Castel Gandolfo, Italy",
+            "address": "Castel Gandolfo"
+        },
+        {
+            "experience": "Farm-to-Table Cooking Class",
+            "description": "Visit a local farm and learn to cook with fresh, organic ingredients.",
+            "cost_per_person": 75.0,
+            "location": "Rome, Italy",
+            "address": "Circo Massimo, Rome"
+        },
+        {
+            "experience": "Sunset Wine Tasting by the Tiber River",
+            "description": "Enjoy a wine tasting experience with a view of the Tiber River at sunset.",
+            "cost_per_person": 70.0,
+            "location": "Rome, Italy",
+            "address": "Ponte Sisto, Rome"
+        },
+        {
+            "experience": "Countryside Cooking Class",
+            "description": "Learn traditional Italian cooking techniques in a countryside setting outside Rome.",
+            "cost_per_person": 65.0,
+            "location": "Rome, Italy",
+            "address": "Frascati, Italy"
+        },
+        {
+            "experience": "Gelato Making Workshop",
+            "description": "Create your own gelato flavors with a gelato master in Rome.",
+            "cost_per_person": 55.0,
+            "location": "Rome, Italy",
+            "address": "Spanish Steps, Rome"
+        },
+        {
+            "experience": "E-bike Tour of Rome Highlights",
+            "description": "Explore the top landmarks of Rome on an electric bike tour with a local guide.",
+            "cost_per_person": 70.0,
+            "location": "Rome, Italy",
+            "address": "Pantheon, Rome"
+        },
+        {
+            "experience": "Truffle Hunting Excursion",
+            "description": "Join a truffle hunting expedition in the Roman countryside and enjoy a truffle-based meal.",
+            "cost_per_person": 90.0,
+            "location": "Rome, Italy",
+            "address": "Nemi, Italy"
+        }
+    ]
+}

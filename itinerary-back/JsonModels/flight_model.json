@@ -1,0 +1,40 @@
+{
+    "currencyCode": "USD",
+    "originDestinations": [
+        {
+        "id": "1",
+        "originLocationCode": "MAD",
+        "destinationLocationCode": "ORD",
+        "departureDateTimeRange": {
+            "date": "2025-06-11"
+        }
+        }
+    ],
+    "travelers": [
+        {
+        "id": "1",
+        "travelerType": "ADULT"
+        },
+        {
+        "id": "2",
+        "travelerType": "ADULT"
+        }
+    ],
+    "sources": [
+        "GDS"
+    ],
+    "searchCriteria": {
+        "maxFlightOffers": 5,
+        "flightFilters": {
+        "cabinRestrictions": [
+            {
+            "cabin": "ECONOMY",
+            "coverage": "MOST_SEGMENTS",
+            "originDestinationIds": [
+                "1"
+            ]
+            }
+        ]
+        }
+    }
+}

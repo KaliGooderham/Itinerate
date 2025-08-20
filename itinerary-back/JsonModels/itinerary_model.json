@@ -1,0 +1,78 @@
+{
+    "itinerary": [
+      {
+        "type": "flight",
+        "title": "Flight from Chicago to Rome",
+        "date": "2025-04-11",
+        "time": "11:25",
+        "airline": "TK",
+        "route": ["ORD", "IST", "FCO"],
+        "description": "Depart from ORD (Chicago O'Hare) to Rome with a layover in Istanbul. Duration: 20h 5m"
+      },
+      {
+        "type": "flight",
+        "title": "Flight Arrival in Rome",
+        "date": "2025-04-12",
+        "time": "14:30",
+        "airline": "TK",
+        "route": ["ORD", "IST", "FCO"],
+        "description": "Arrive at FCO (Rome Fiumicino Airport) from Chicago via Istanbul"
+      },
+      {
+        "type": "stay",
+        "title": "Hotel Tiber Fiumicino Check-in",
+        "date": "2025-04-11",
+        "time": "13:00",
+        "name": "Hotel Tiber Fiumicino",
+        "address": "Via Della Torre Clementina, 276, Rome, Italy",
+        "description": "Charming hotel near Fiumicino beach with airport access.",
+        "link": "https://www.hoteltiberfiumicino.com/"
+      },
+      {
+        "type": "experience",
+        "title": "Food and Wine Tasting Tour",
+        "date": "2025-04-13",
+        "time": "10:00",
+        "location": "Rome, Italy",
+        "address": "Via del Corso, Rome",
+        "description": "Explore local markets and taste traditional Italian foods and wines in Rome.",
+        "cost_per_person": 80.0
+      },
+      {
+        "type": "experience",
+        "title": "Farm-to-Table Cooking Class",
+        "date": "2025-04-15",
+        "time": "11:00",
+        "location": "Rome, Italy",
+        "address": "Circo Massimo, Rome",
+        "description": "Visit a local farm and learn to cook with fresh, organic ingredients.",
+        "cost_per_person": 75.0
+      },
+      {
+        "type": "flight",
+        "title": "Return Flight to Chicago",
+        "date": "2025-05-28",
+        "time": "07:00",
+        "airline": "TK",
+        "route": ["FCO", "IST", "ORD"],
+        "description": "Depart from FCO (Rome) to ORD (Chicago) with a layover in Istanbul. Duration: 17h 45m"
+      },
+      {
+        "type": "stay",
+        "title": "Hotel Tiber Fiumicino Check-out",
+        "date": "2025-05-28",
+        "time": "11:00",
+        "name": "Hotel Tiber Fiumicino",
+        "address": "Via Della Torre Clementina, 276, Rome, Italy"
+      },
+      {
+        "type": "flight",
+        "title": "Arrival in Chicago",
+        "date": "2025-05-28",
+        "time": "17:45",
+        "airline": "TK",
+        "route": ["FCO", "IST", "ORD"],
+        "description": "Arrive in Chicago O'Hare from Rome."
+      }
+    ]
+  }
